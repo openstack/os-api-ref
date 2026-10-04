@@ -23,6 +23,7 @@ classifiers = [
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
     "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
     "Typing :: Typed",
 ]
 
@@ -31,7 +32,7 @@ Homepage = "https://docs.openstack.org/os-api-ref"
 Repository = "https://opendev.org/openstack/os-api-ref"
 
 [tool.setuptools.packages.find]
-include = ["os_api_ref"]
+include = ["os_api_ref*"]
 
 [tool.mypy]
 python_version = "3.11"
